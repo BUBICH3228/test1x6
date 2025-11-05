@@ -1,0 +1,780 @@
+"DOTAAbilities"
+{
+
+"item_yasha_and_kaya"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "4200"
+    "ItemShopTags"                  "damage;str;agi;attack_speed;unique"
+    "ItemQuality"                   "artifact"
+    "ItemAliases"                   "ynk;y&k;sk;yasha and kaya"
+    "ItemDisassembleRule"           "DOTA_ITEM_DISASSEMBLE_ALWAYS"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "SuggestLategame"               "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_agility"         "16"
+        "bonus_intellect"           "16"
+        "bonus_attack_speed"    "20"
+        "mana_regen_multiplier"     "50"
+        "movement_speed_percent_bonus"  "12"
+        "spell_amp"                 "15"
+        "cast_speed_pct"        "25"
+    }
+}
+
+"item_arcane_blink"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_OVERSHOOT"
+
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "1400"          // If updating this, update AbilityOvershootCastRange to 4/5 of this value
+    "AbilityCastPoint"              "0.0"
+    "AbilityManaCost"               "0"
+    "AbilityCooldown"               "11.0"
+    "AbilitySharedCooldown"         "blink"
+    
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "6800"
+    "ItemShopTags"                  "teleport;mobility;escape;magic_dmg"
+    "ItemQuality"                   "component"
+    //"SideShop"                        "1"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "SuggestLategame"               "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "blink_range"           "1400"
+        "blink_damage_cooldown" "3.0"
+        "blink_range_clamp"     "1120"
+        "bonus_intellect"       "25"
+        "heal_amount"           "250"
+        "mana_amount"           "100"
+        "debuff_amp"            "0"
+        "duration"              "0"
+    }
+}
+
+"item_swift_blink"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_OVERSHOOT"
+
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "1200"          // If updating this, update AbilityOvershootCastRange to 4/5 of this value
+    "AbilityCastPoint"              "0.0"
+    "AbilityCooldown"               "15.0"
+    "AbilityManaCost"               "0"
+    "AbilitySharedCooldown"         "blink"
+    
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "6800"
+    "ItemShopTags"                  "teleport;mobility;escape"
+    "ItemQuality"                   "component"
+    //"SideShop"                        "1"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "SuggestLategame"               "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "blink_range"           "1200"
+        "blink_damage_cooldown" "3.0"
+        "blink_range_clamp"     "960"
+        "bonus_agility"     "25"
+        "bonus_movement"        "40"
+        "bonus_agi_active"      "50"
+        "duration"      "6"
+    }
+}
+
+
+"item_overwhelming_blink"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_ROOT_DISABLES | DOTA_ABILITY_BEHAVIOR_OVERSHOOT"
+    "AbilityUnitDamageType"         "DAMAGE_TYPE_MAGICAL"   
+
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "1200"          // If updating this, update AbilityOvershootCastRange to 4/5 of this value
+    "AbilityOvershootCastRange"     "960"
+    "AbilityCastPoint"              "0.0"
+    "AbilityCooldown"               "15.0"
+    "AbilityManaCost"               "0"
+    "AbilitySharedCooldown"         "blink"
+    
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "6800"
+    "ItemShopTags"                  "teleport"
+    "ItemQuality"                   "component"
+    "ItemAliases"                   "blink dagger"
+    //"SideShop"                        "1"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "blink_range"           "1200"
+        "blink_damage_cooldown" "3.0"
+        "blink_range_clamp"     "960"
+        "bonus_strength"        "25"
+        "radius"        
+        {
+            "value" "800"
+            "affected_by_aoe_increase"  "1"
+        }
+        "movement_slow"     "50"
+        "attack_slow"       "50"
+        "duration"      "6"
+        "damage_base"           "100"
+        "damage_pct_instant"        "150"
+        "damage_pct_over_time"      "300"
+    }
+}
+
+"item_rapier"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_TOGGLE"
+    "Model"                         "models/props_gameplay/divine_rapier.vmdl"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "5600"
+    "ItemShopTags"                  "damage"
+    "ItemQuality"                   "epic"
+    "ItemAliases"                   "divine rapier"
+    "ItemShareability"              "ITEM_NOT_SHAREABLE"
+    "ItemSellable"                  "0"
+    "ItemKillable"                  "0"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_TO_SPECTATORS | DECLARE_PURCHASES_IN_SPEECH"
+    "ItemContributesToNetWorthWhenDropped"  "0"
+    "AllowedInBackpack"             "0"
+    "IsTempestDoubleClonable"       "0"
+    "ItemDisassembleRule"               "DOTA_ITEM_DISASSEMBLE_NEVER"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_spell_amp"       "30"
+        "bonus_damage"          "220"
+        "bonus_damage_base"     "80"
+    }
+}
+
+"item_bloodthorn"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "250"                                                       // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "FightRecapLevel"               "1"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "900"
+    "AbilityCastPoint"              "0.0"
+    "AbilityCooldown"               "15.0"
+    "AbilitySharedCooldown"         "orchid"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityManaCost"               "125"
+    "ItemCost"                      "6800"
+    "ItemShopTags"                  "int;attack_speed;damage;regen_mana;damage;hard_to_tag"
+    "ItemQuality"                   "epic"
+    "ItemAliases"                   "orchid malevolence"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_intellect"           "10"
+        "bonus_attack_speed"        "95"
+        "bonus_mana_regen"          "3.25"
+        "bonus_health_regen"        "6.5"   
+        "silence_duration"          "4"
+        "silence_damage_percent"    "40"
+        "bonus_damage"              "10"
+        "duration"                  "6"         
+        "spell_amp_debuff"          "35"
+        "proc_damage"               "40"
+        "proc_damage_creeps"        "25"
+        "passive_proc_damage"       "60"
+        "proc_chance"               "40"
+    }
+}
+
+
+"item_lotus_orb"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "226"                                                       // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_FRIENDLY"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO"
+    "FightRecapLevel"               "1"
+    
+    "AbilityCooldown"               "16.0"
+    "AbilityCastRange"              "900"
+    "AbilityManaCost"               "175"
+
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "3850"
+    "ItemShopTags"                  "regen_health;regen_mana;str;agi;int;hard_to_tag"
+    "ItemQuality"                   "epic"
+    "ItemAliases"                   "ls;lotus orb"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ItemDisassembleRule"           "DOTA_ITEM_DISASSEMBLE_ALWAYS"
+    "ShouldBeSuggested"             "1" 
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_armor"       "10"
+        "bonus_health_regen"    "6.5"
+        "bonus_mana_regen"      "4.0"
+        "bonus_mana"            "250"
+        "active_duration"       "5"
+    }
+}
+
+"item_cloak"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "31"                                                        // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+    
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "800"
+    "ItemShopTags"                  "magic_resist"
+    "ItemQuality"                   "component"
+    "ItemAliases"                   "cloak"
+    //"SideShop"                        "1"     
+
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_magical_armor"   "15"
+        "tooltip_resist"    "15" 
+    }
+}
+
+
+"item_blood_grenade"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "1123"                                                      // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE | DOTA_ABILITY_BEHAVIOR_IGNORE_BACKSWING"  
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "Model"                         "models/props_gameplay/neutral_box.vmdl"
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "900"
+    "AbilityCastPoint"              "0.2"
+    "AbilityHealthCost"             "75"
+    "AbilityCooldown"               "10"
+
+    
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "65"
+    "ItemShopTags"                  "consumable"
+    "ItemQuality"                   "consumable"
+    "ItemAliases"                   "grenade"
+    "ItemStockMax"                  "0"
+    "ItemStockInitial"              "0"
+    "ItemStockTime"                 "0"
+    "ItemInitialCharges"            "1"
+    "ItemPermanent"                 "0"
+    "IsTempestDoubleClonable"       "0"
+    "ShouldBeInitiallySuggested"    "1"
+    "ItemStackableMax"              "3"
+    "ItemStackable"                 "1"
+
+
+    "ItemPermanent"                 "0"
+    "ItemStockTime"                 "1"           
+    "ItemStockInitial"              "0"
+    "ItemStockMax"                  "1"
+    "ItemInitialStockTime"          "135.0"
+
+
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "speed"                 "1100"
+        "radius"                "300"
+        "movespeed_slow"        "-25"
+        "bonus_health"          "50"
+        "damage_over_time"      "35"
+        "impact_damage"         "80"
+        "tick_rate"             "1"
+        "debuff_duration"       "5"
+    }
+}
+
+"item_ghost"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "37"                                                // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+    "FightRecapLevel"               "1"
+    
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCooldown"               "22.0"       
+    "AbilitySharedCooldown"         "ethereal"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "1500"
+    "ItemShopTags"                  "int;agi;str;hard_to_tag"
+    "ItemQuality"                   "component"
+    "ItemAliases"                   "ghost scepter"
+    "ShouldBeSuggested"             "1"
+
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_all_stats"       "5"
+        "duration"              "3.0"
+        "extra_spell_damage_percent"    "-40"
+    }
+}
+
+
+
+"item_wind_waker"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "610"                                                       // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET | DOTA_ABILITY_BEHAVIOR_DONT_RESUME_ATTACK"
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_CUSTOM"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_CUSTOM"
+    "FightRecapLevel"               "1"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "550"
+    "AbilityCastPoint"              "0.0"
+
+    // Stats        
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCooldown"               "18.0"
+    "AbilitySharedCooldown"         "cyclone"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityManaCost"               "175"
+    "ItemCost"                      "6825"
+    "ItemShopTags"                  "int;regen_mana;move_speed;hard_to_tag"
+    "ItemQuality"                   "rare"
+    "ItemAliases"                   "cyclone;wind waker;ww"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ShouldBeSuggested"             "1"
+
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_movement_speed"  "30"
+        "bonus_mana_regen"      "3.0"
+        "bonus_intellect"       "35"
+        "cyclone_duration"      "2.5"
+        "tooltip_drop_damage"   "50"
+        "tornado_speed" "330"
+        
+    }
+}
+
+
+"item_disperser"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "1097"                                                      // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_BOTH"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "FightRecapLevel"               "1"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "600"
+    "AbilityCastPoint"              "0.0"
+    "AbilityCooldown"               "15.0"
+    "AbilityManaCost"               "75"
+    "AbilitySharedCooldown"         "diffusal"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "5700"
+    "ItemShopTags"                  "agi;int;unique;hard_to_tag"
+    "ItemQuality"                   "artifact"
+    "ItemAliases"                   "diffusal blade 1"
+    "ItemPermanent"                 "1"
+
+
+    "UpgradesItems"                 "item_diffusal_blade"
+    "UpgradeRecipe"                 "item_recipe_diffusal_blade"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_agility"         "40"
+        "bonus_intellect"       "10"
+        "feedback_mana_burn"    "32"
+        "feedback_mana_burn_illusion_melee" "5"
+        "feedback_mana_burn_illusion_ranged"    "5"  
+        "purge_root_duration"   "3.0"
+        "damage_per_burn"       "1.0"
+        "enemy_effect_duration" "5.0"
+        "ally_effect_duration"  "5.0"
+        "movement_speed_buff_rate"  "5"
+        "phase_movement_speed"      "100"
+        "slow_resist"           "40"
+    }
+}
+
+
+"item_diffusal_blade"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "174"                                                       // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "FightRecapLevel"               "1"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "600"
+    "AbilityCastPoint"              "0.0"
+    "AbilityCooldown"               "15.0"
+    "AbilitySharedCooldown"         "diffusal"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "AbilityManaCost"                "25"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "3150"
+    "ItemShopTags"                  "agi;int;unique;hard_to_tag"
+    "ItemQuality"                   "artifact"
+    "ItemAliases"                   "diffusal blade 1"
+    "ItemPermanent"                 "1"
+
+    "UpgradesItems"                 "item_diffusal_blade"
+    "UpgradeRecipe"                 "item_recipe_diffusal_blade"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_agility"         "15"
+        "bonus_intellect"       "10"
+        "feedback_mana_burn"    "25"
+        "feedback_mana_burn_illusion_melee" "5"
+        "feedback_mana_burn_illusion_ranged"    "5"
+        "purge_rate"            "5"
+        "purge_root_duration"   "3.0"
+        "purge_slow_duration"   "4.0"
+        "damage_per_burn"       "1"
+    }
+}
+
+"item_mage_slayer"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "598"                                                       // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+    // Stats        
+    //-------------------------------------------------------------------------------------------------------------
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "2825"
+    "ItemShopTags"                  "hard_to_tag"
+    "ItemQuality"                   "rare"
+    "ItemAliases"                   "mage slayer;ms"
+    "ShouldBeInitiallySuggested"    "1"
+
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_magical_armor"   "15"
+        "bonus_attack_speed"    "30"
+        "spell_amp_debuff"      "25"
+        "bonus_health_regen"    "5"
+        "bonus_mana_regen"      "2"
+        "bonus_damage"          "8"         
+        "duration"      "4"
+        "dps"   "30"
+    }
+}
+
+"item_shivas_guard"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "119"                                                       // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+    "FightRecapLevel"               "1"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+    // Stats        
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCooldown"               "20"
+    "AbilityCastRange"              "900"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityManaCost"               "100"
+    "ItemCost"                      "5175"
+    "ItemShopTags"                  "int;armor;hard_to_tag"
+    "ItemQuality"                   "epic"
+    "ItemAliases"                   "shiva's guard;shivas"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_intellect"       "5"
+        "bonus_strength"        "5"
+        "bonus_agility"         "5"
+        "bonus_hp_regen"        "5"
+        "bonus_armor"           "15"
+        "aura_radius"           
+        {
+            "value" "1200"
+            "affected_by_aoe_increase"  "1"
+        }
+        "aura_attack_speed"     "-45"
+        "blast_damage"          "200"
+        "blast_movement_speed"  "-40"
+        "blast_debuff_duration" "4.0"
+        "blast_radius"          
+        {
+            "value"     "900"
+            "affected_by_aoe_increase"  "1"
+        }
+        "blast_speed"           "400"
+        "restoration_reduction_aura"    "20"
+        "illusion_multiplier_pct"   "150"
+        "spell_amp"         "12"                
+        "resist_debuff_duration"    "16.0"
+    }
+}
+
+
+"item_orchid"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "98"                                                        // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "FightRecapLevel"               "1"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_YES"
+
+    // Stats
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCastRange"              "900"
+    "AbilityCastPoint"              "0.0"
+    "AbilityCooldown"               "18.0"
+    "AbilitySharedCooldown"         "orchid"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityManaCost"               "125"
+    "ItemCost"                      "3475"
+    "ItemShopTags"                  "int;attack_speed;damage;regen_mana;damage;hard_to_tag"
+    "ItemQuality"                   "rare"
+    "ItemAliases"                   "orchid malevolence;silence"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    
+    "AbilityValues"
+    {
+        "bonus_attack_speed"    "35"
+        "bonus_damage"          "10"
+        "bonus_mana_regen"      "3"
+        "bonus_health_regen"    "6.0"
+        "bonus_intellect"       "10"
+        "silence_damage_percent"    "20"
+        "silence_duration"      "4"
+    }
+}
+
+"item_nullifier"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "225"                                                       // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+    "AbilityUnitTargetTeam"         "DOTA_UNIT_TARGET_TEAM_ENEMY"
+    "AbilityUnitTargetType"         "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+    "AbilityUnitTargetFlags"        "DOTA_UNIT_TARGET_FLAG_INVULNERABLE | DOTA_UNIT_TARGET_FLAG_MAGIC_IMMUNE_ENEMIES"
+    "FightRecapLevel"               "1"
+    
+    "AbilityCooldown"               "12.0"
+    "AbilityCastRange"              "900"
+    "AbilityManaCost"               "0"
+    
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "4725"
+    "ItemQuality"                   "epic"
+    "ItemAliases"                   "nlf;nullifier"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_damage"          "75"
+        "bonus_armor"           "10"
+        "bonus_regen"           "6"
+        "mute_duration"         "4.0"
+        "projectile_speed"      "1800"
+        "slow_pct"              "10"
+        "slow_interval_duration"    "0.5"
+        
+    }
+}
+
+"item_satanic"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "ID"                            "156"                                                       // unique ID number for this item.  Do not change this once established or it will invalidate collected stats.
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+    "FightRecapLevel"               "2"
+    "SpellDispellableType"          "SPELL_DISPELLABLE_NO"
+
+    // Stats        
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityCooldown"               "30.0"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "5050"
+    "ItemShopTags"                  "damage;str;armor;unique;hard_to_tag"
+    "ItemQuality"                   "artifact"
+    "ItemAliases"                   "satanic"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_IN_SPEECH | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ShouldBeSuggested"             "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_strength"        "25"
+        "bonus_damage"          "25"
+        "lifesteal_percent"     "30"
+        "creep_lifesteal_reduction_pct" "40"
+        "unholy_lifesteal_percent"  "130"
+        "unholy_lifesteal_total_tooltip"    "160"
+        "unholy_duration"       "6.0"
+    }
+}
+
+//=================================================================================================================
+"item_octarine_core"
+{
+    // General
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityBehavior"               "DOTA_ABILITY_BEHAVIOR_PASSIVE"
+
+    // Item Info
+    //-------------------------------------------------------------------------------------------------------------
+    "ItemCost"                      "4800"
+    "ItemShopTags"                  "move_speed;boost_mana;mana_pool;mana"
+    "ItemQuality"                   "rare"
+    "ItemDeclarations"              "DECLARE_PURCHASES_TO_TEAMMATES | DECLARE_PURCHASES_TO_SPECTATORS"
+    "ItemDisassembleRule"           "DOTA_ITEM_DISASSEMBLE_ALWAYS"
+    "SuggestLategame"               "1"
+    
+    // Special  
+    //-------------------------------------------------------------------------------------------------------------
+    "AbilityValues"
+    {
+        "bonus_cooldown"        "20"
+        "bonus_health"          "450"
+        "bonus_mana"            "450"
+        "bonus_health_regen"    "0"
+        "bonus_mana_regen"      "6"
+    }
+}
+
+
+}
+

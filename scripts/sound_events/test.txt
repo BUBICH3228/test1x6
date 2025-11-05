@@ -1,0 +1,214 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+
+Ember.Chains_Stun =
+{
+   pitch = 1
+   type = "dota_src1_3d"
+   soundlevel = 81
+   pitch_rand_min = 0
+   vsnd_files = 
+   [
+      "sounds/weapons/hero/phoenix/projectile_impact.vsnd",
+   ]
+   volume = 1.6000000238419
+   distance_max = 1600
+   pitch_rand_max = 0
+}
+
+Ember.Fire_burn =
+{
+   pitch = 1
+   soundlevel = 81
+   volume_fade_out = 1
+   distance_max = 1600
+   type = "dota_src1_3d"
+   pitch_rand_min = -0.050000000745058
+   volume = 0.69999998807907
+   vsnd_files = 
+   [
+      "sounds/physics/movement/hero/warlock/golem_spawn_loop.vsnd",
+   ]
+   pitch_rand_max = -0.050000000745058
+}
+
+Ember.Guard_Lowhp =
+{
+   pitch = 1
+   type = "dota_src1_3d"
+   soundlevel = 81
+   pitch_rand_min = 0
+   vsnd_files = 
+   [
+      "sounds/items/magic_lamp.vsnd",
+   ]
+   volume = 1
+   distance_max = 1600
+   pitch_rand_max = 0
+}
+
+Ember.Fire_burn_target =
+{
+   pitch = 1
+   soundlevel = 81
+   volume_fade_out = 1
+   distance_max = 1600
+   type = "dota_src1_3d"
+   pitch_rand_min = -0.10000000149012
+   volume = 0.69999998807907
+   vsnd_files = 
+   [
+      "sounds/weapons/hero/doom_bringer/idle_loop.vsnd",
+   ]
+   pitch_rand_max = -0.10000000149012
+}
+
+Ember.Chain_speed_ready =
+{
+   pitch = 1
+   soundlevel = 81
+   volume_fade_out = 1
+   distance_max = 1600
+   type = "dota_src1_3d"
+   pitch_rand_min = 0.20000000298023
+   volume = 1.6000000238419
+   vsnd_files = 
+   [
+      "sounds/weapons/hero/lina/flame_cloak.vsnd",
+   ]
+   pitch_rand_max = 0.40000000596046
+}
+
+Ember.Chain_speed =
+{
+   pitch = 1
+   soundlevel = 81
+   volume_fade_out = 1
+   distance_max = 1600
+   type = "dota_src1_3d"
+   pitch_rand_min = 0.20000000298023
+   volume = 1.6000000238419
+   vsnd_files = 
+   [
+      "sounds/weapons/hero/lina/flame_cloak.vsnd",
+   ]
+   pitch_rand_max = 0.40000000596046
+}
+
+Ember.Chains_Proc =
+{
+   pitch = 1
+   type = "dota_src1_3d"
+   soundlevel = 81
+   pitch_rand_min = 0.10000000149012
+   vsnd_files = 
+   [
+      "sounds/weapons/hero/ember_spirit/nunchaku_whip.vsnd",
+   ]
+   volume = 1.3999999761581
+   distance_max = 1600
+   pitch_rand_max = 0.10000000149012
+}
+
+Voice.Ember.1_2 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_kill_13.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+DoubleRating.npc_dota_hero_ember_spirit =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_inthebag_01.vsnd",
+      "sounds/vo/ember_spirit/embr_inthebag_02.vsnd",
+   ]
+   volume = 1.2999999523163
+}
+
+Voice.Ember.1_1 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_laugh_19.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+Voice.Ember.2_1 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_fireremrun_07.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+Voice.Ember.2_2 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_kill_15.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+Voice.Ember.3_1 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_rival_29.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+Voice.Ember.3_2 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_failure_02.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+Voice.Ember.4_1 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_move_02.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+Voice.Ember.5_1 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_sleightoffist_06.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+Voice.Ember.6_1 =
+{
+   type = "dota_src1_3d"
+   vsnd_files = 
+   [
+      "sounds/vo/ember_spirit/embr_rare_02.vsnd",
+   ]
+   volume = 1.6000000238419
+}
+
+}

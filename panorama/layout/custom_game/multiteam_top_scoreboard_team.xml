@@ -1,0 +1,24 @@
+<!-- xml reconstructed by Source 2 Viewer 13.0.0.0 - https://valveresourceformat.github.io -->
+<root>
+	<styles>
+		<include src="s2r://panorama/styles/dotastyles.vcss_c" />
+		<include src="s2r://panorama/styles/custom_game/multiteam_top_scoreboard.vcss_c" />
+		<include src="s2r://panorama/styles/custom_game/shared_scoreboard_styles.vcss_c" />
+		<include src="s2r://panorama/styles/custom_game/player_tips.vcss_c" />
+	</styles>
+	<Panel hittest="false" class="ScoreboardTeamWrapper">
+		<Panel hittest="false" id="ScoreboardTeam">
+			<Panel id="LocalTeamOverlay" />
+			<Panel hittest="false" id="PlayersContainer" />
+			<Panel class="TeamNetworthSummary" id="TeamNetworthSummary">
+				<Panel class="TeamNetworthCenter">
+					<Panel class="GoldIconTeamNetworth" />
+					<Label class="GoldTeamNetworth" id="GoldTeamNetworth" text="0" />
+				</Panel>
+			</Panel>
+			<Panel id="RazorCount">
+				<Label id="RazorCountLabel" />
+			</Panel>
+		</Panel>
+	</Panel>
+</root>
